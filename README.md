@@ -1,0 +1,2 @@
+# sinz.exit
+hai
